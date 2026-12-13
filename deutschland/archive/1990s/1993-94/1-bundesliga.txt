@@ -365,11 +365,6 @@ Spieltag 28
   SG Wattenscheid 09       3-1  Hamburger SV
 
 
-Spieltag 32
-[So 3.4.]
-  Bayern München           5-0  1. FC Nürnberg
-
-
 Spieltag 29
 [Mi 6.4.]
   Eintracht Frankfurt      1-2  MSV Duisburg
@@ -419,7 +414,8 @@ Spieltag 32
   VfB Stuttgart            0-4  SC Freiburg
   SG Wattenscheid 09       0-2  1. FC Kaiserslautern
   Werder Bremen            3-1  1. FC Köln
-
+[Di 3.5.]
+  Bayern München           5-0  1. FC Nürnberg
 
 Spieltag 33
 [Sa 30.4.]
