@@ -264,7 +264,7 @@ Round 18
   20.45  Vitesse Arnhem           0-1 (0-1)  PSV Eindhoven
 [Sun Jan/18]
   12.30  Willem II Tilburg        1-0 (0-0)  Go Ahead Eagles
-  14.30  FC Utrecht               1-2 (0-0)  SC Heerenveen
+  14.30  FC Utrecht               1-2 (0-1)  SC Heerenveen
          Feyenoord Rotterdam      3-1 (1-0)  FC Twente
   16.45  Heracles Almelo          0-3 (0-1)  SBV Excelsior Rotterdam
 
@@ -288,7 +288,7 @@ Round 20
 [Fri Jan/30]
   20.00  FC Dordrecht             0-0  SC Heerenveen
 [Sat Jan/31]
-  18.30  PSV Eindhoven            2-1 (0-0)  Willem II Tilburg
+  18.30  PSV Eindhoven            2-1 (0-1)  Willem II Tilburg
   19.45  SBV Excelsior Rotterdam  0-0  NAC Breda
          FC Groningen             2-0 (1-0)  Go Ahead Eagles
   20.45  FC Twente                2-1 (0-0)  SC Cambuur
@@ -397,7 +397,7 @@ Round 27
          NAC Breda                1-0 (0-0)  Go Ahead Eagles
   20.45  SBV Excelsior Rotterdam  2-3 (0-1)  Willem II Tilburg
 [Sun Mar/15]
-  12.30  ADO Den Haag             1-3 (0-1)  Heracles Almelo
+  12.30  ADO Den Haag             1-3 (1-1)  Heracles Almelo
   14.30  SC Heerenveen            1-4 (1-3)  Ajax Amsterdam
          PSV Eindhoven            2-1 (1-1)  FC Groningen
   16.45  FC Dordrecht             1-2 (0-1)  Feyenoord Rotterdam
